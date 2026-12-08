@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.propertytax.PropertyTaxController"
+            styleClass="app-root">
+
+    <top>
+        <VBox styleClass="header">
+            <Label text="Property Tax Calculator" styleClass="app-title"/>
+            <Label text="Estimate assessment value and annual property tax"
+                   styleClass="app-subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20">
+            <padding>
+                <Insets top="24" right="32" bottom="24" left="32"/>
+            </padding>
+
+            <VBox styleClass="input-card" spacing="12">
+                <Label text="Actual Property Value" styleClass="field-label"/>
+                <HBox alignment="CENTER_LEFT" spacing="10">
+                    <Label text="USD" styleClass="currency-badge"/>
+                    <TextField fx:id="propertyValueField"
+                               promptText="Enter property value"
+                               HBox.hgrow="ALWAYS"
+                               styleClass="value-input"/>
+                </HBox>
+                <Label fx:id="validationLabel"
+                       text=""
+                       styleClass="validation-message"
+                       wrapText="true"/>
+
+                <HBox spacing="12" styleClass="button-row">
+                    <Button text="Calculate Tax"
+                            onAction="#calculateTax"
+                            defaultButton="true"
+                            styleClass="primary-button"/>
+                    <Button text="Clear"
+                            onAction="#clear"
+                            styleClass="secondary-button"/>
+                </HBox>
+            </VBox>
+
+            <GridPane hgap="16" vgap="16" styleClass="results-grid">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="33.33"/>
+                    <ColumnConstraints percentWidth="33.33"/>
+                    <ColumnConstraints percentWidth="33.34"/>
+                </columnConstraints>
+
+                <VBox styleClass="result-card actual-card"
+                      GridPane.columnIndex="0" GridPane.rowIndex="0">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Region styleClass="card-accent"/>
+                        <Label text="ACTUAL VALUE" styleClass="result-title"/>
+                    </HBox>
+                    <Label fx:id="actualPropertyValueLabel"
+                           text="0.00"
+                           styleClass="result-value"/>
+                    <Label text="Value entered by the user"
+                           styleClass="result-description"
+                           wrapText="true"/>
+                </VBox>
+
+                <VBox styleClass="result-card assessment-card"
+                      GridPane.columnIndex="1" GridPane.rowIndex="0">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Region styleClass="card-accent"/>
+                        <Label text="ASSESSMENT VALUE"
+                               styleClass="result-title"/>
+                    </HBox>
+                    <Label fx:id="assessmentValueLabel"
+                           text="0.00"
+                           styleClass="result-value"/>
+                    <Label text="60% of the actual property value"
+                           styleClass="result-description"
+                           wrapText="true"/>
+                </VBox>
+
+                <VBox styleClass="result-card tax-card"
+                      GridPane.columnIndex="2" GridPane.rowIndex="0">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Region styleClass="card-accent"/>
+                        <Label text="PROPERTY TAX"
+                               styleClass="result-title"/>
+                    </HBox>
+                    <Label fx:id="propertyTaxLabel"
+                           text="0.00"
+                           styleClass="result-value"/>
+                    <Label text="0.64 per 100 of assessment"
+                           styleClass="result-description"
+                           wrapText="true"/>
+                </VBox>
+            </GridPane>
+        </VBox>
+    </center>
+</BorderPane>

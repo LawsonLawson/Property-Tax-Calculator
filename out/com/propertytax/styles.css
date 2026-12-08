@@ -1,0 +1,154 @@
+.app-root {
+    -fx-background-color: #f4f7fb;
+    -fx-font-family: "Segoe UI", "Inter", "Arial";
+}
+
+.header {
+    -fx-background-color: #102a43;
+    -fx-padding: 24 32 22 32;
+}
+
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.app-subtitle {
+    -fx-text-fill: #bcccdc;
+    -fx-font-size: 14px;
+    -fx-padding: 5 0 0 0;
+}
+
+.input-card,
+.result-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #d9e2ec;
+    -fx-border-radius: 12;
+}
+
+.input-card {
+    -fx-padding: 20;
+}
+
+.field-label {
+    -fx-text-fill: #243b53;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.currency-badge {
+    -fx-background-color: #e6eff7;
+    -fx-background-radius: 7;
+    -fx-text-fill: #486581;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 11 10 11 10;
+}
+
+.value-input {
+    -fx-background-color: white;
+    -fx-border-color: #bcccdc;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-text-fill: #102a43;
+    -fx-font-size: 16px;
+    -fx-padding: 10 12 10 12;
+}
+
+.value-input:focused {
+    -fx-border-color: #1f77b4;
+    -fx-border-width: 2;
+}
+
+.validation-message {
+    -fx-text-fill: #627d98;
+    -fx-font-size: 13px;
+    -fx-min-height: 18;
+}
+
+.validation-error {
+    -fx-text-fill: #b42318;
+    -fx-font-weight: bold;
+}
+
+.validation-success {
+    -fx-text-fill: #18794e;
+}
+
+.button-row {
+    -fx-padding: 4 0 0 0;
+}
+
+.primary-button,
+.secondary-button {
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 11 18 11 18;
+}
+
+.primary-button {
+    -fx-background-color: #1f77b4;
+    -fx-text-fill: white;
+}
+
+.primary-button:hover {
+    -fx-background-color: #17699a;
+}
+
+.secondary-button {
+    -fx-background-color: white;
+    -fx-border-color: #bcccdc;
+    -fx-text-fill: #486581;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #f0f4f8;
+}
+
+.result-card {
+    -fx-padding: 18;
+    -fx-min-height: 160;
+}
+
+.assessment-card {
+    -fx-border-color: #b6d4ed;
+}
+
+.tax-card {
+    -fx-border-color: #b7dfc8;
+}
+
+.card-accent {
+    -fx-background-color: #1f77b4;
+    -fx-background-radius: 3;
+    -fx-min-width: 4;
+    -fx-pref-width: 4;
+    -fx-pref-height: 18;
+}
+
+.tax-card .card-accent {
+    -fx-background-color: #2f9e44;
+}
+
+.result-title {
+    -fx-text-fill: #486581;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.result-value {
+    -fx-text-fill: #102a43;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-padding: 18 0 6 0;
+}
+
+.result-description {
+    -fx-text-fill: #829ab1;
+    -fx-font-size: 12px;
+}
