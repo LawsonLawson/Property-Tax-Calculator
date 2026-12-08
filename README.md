@@ -23,8 +23,12 @@ src/
     resources/com/propertytax/
       property-tax-view.fxml
       styles.css
+
+
   test/java/com/propertytax/
     PropertyTaxCalculatorTest.java
+
+
 out/                 Compiled .class files and copied resources
 run.sh               Compile and run the application
 ```
