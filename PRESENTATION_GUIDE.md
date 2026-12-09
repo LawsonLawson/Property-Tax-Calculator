@@ -76,5 +76,3 @@ the application.
 
 Enter `10000.00`, then select Calculate Tax. The expected assessment and tax
 are $6,000.00 and $38.40. Select Clear to reset the interface.
-
-## 14. Possible lecturer questions
